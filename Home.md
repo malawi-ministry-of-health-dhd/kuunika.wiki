@@ -5,4 +5,4 @@ This is the is accompanying wiki for the Kuunika Mono Repo. This wiki contains s
 
 ## Project Table of Contents
 
-- Terminology Service Dashboard
+- [Terminology Service Dashboard](https://github.com/Kuunika/kuunika/wiki/Terminology-Service-Dashboard---Home)
