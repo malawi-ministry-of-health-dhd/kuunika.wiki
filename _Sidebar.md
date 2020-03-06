@@ -1,5 +1,5 @@
-### Kuunika
-[Home](https://github.com/Kuunika/kuunika/wiki)
+**Kuunika**
+* [Home](https://github.com/Kuunika/kuunika/wiki)
 
-### Terminology Service Dashboard
-[Home](https://github.com/Kuunika/kuunika/wiki/Terminology-Service-Dashboard---Home)
+**Terminology Service Dashboard**
+* [Home](https://github.com/Kuunika/kuunika/wiki/Terminology-Service-Dashboard---Home)
