@@ -9,4 +9,4 @@
 
 
 **Technology Stack & Tools**
-[https://github.com/Kuunika/kuunika/wiki/Kuunika-Technology-&-Tools-Stack](Tools and Technology)
+* [Tools and Technology](https://github.com/Kuunika/kuunika/wiki/Kuunika-Technology-&-Tools-Stack)
