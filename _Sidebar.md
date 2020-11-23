@@ -17,3 +17,4 @@
 
 **Technology Stack & Tools**
 * [Tools and Technology](https://github.com/Kuunika/kuunika/wiki/Kuunika-Technology-&-Tools-Stack)
+* [FAQ](https://github.com/Kuunika/kuunika/wiki/FAQs)
