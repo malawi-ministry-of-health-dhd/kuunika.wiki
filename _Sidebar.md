@@ -8,7 +8,7 @@
 * [User Guide](https://github.com/Kuunika/kuunika/wiki/Terminology-Service-Dashboard---User-Guide)
 
 **Product Master**
-* [Home] (https://github.com/Kuunika/kuunika/wiki/Product-Master-Home)
+* [Home](https://github.com/Kuunika/kuunika/wiki/Product-Master-Home)
 
 **Master Health Facility Registry**
 
