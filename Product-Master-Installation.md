@@ -1,16 +1,16 @@
 ## Local Setup
 
+### Setup Open Concept Lab
+[Open Concept Lab API Installation](https://github.com/OpenConceptLab/oclapi)
+
 ### Dependencies
 
 - [NodeJS > v10.15.0](https://nodejs.org/en/download/)
 
 
-
 ### Setup
 
 This project uses NestJs v7.0.0, click the following link to thier respective documentation for more information on [NestJs](https://docs.nestjs.com/).
-
-
 
 ### Installation
 
