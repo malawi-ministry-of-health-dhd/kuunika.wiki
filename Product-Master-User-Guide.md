@@ -1,8 +1,8 @@
-# Product Master 101
+# Product Master User Guide
 
 ## API Endpoint
 
-* `http://product-master.health.gov.mw/`
+* `http://product-master.health.gov.mw/api/v1`
 
 ## OCL REST Resources
 
