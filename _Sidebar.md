@@ -9,6 +9,7 @@
 
 **Product Master**
 * [Home](https://github.com/Kuunika/kuunika/wiki/Product-Master-Home)
+* [User Guide](https://github.com/Kuunika/kuunika/wiki/Product-Master-User-Guide)
 
 **Master Health Facility Registry**
 
