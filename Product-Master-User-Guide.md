@@ -46,6 +46,11 @@ GET /products/?pageSize=10&page=2&name=rhze
 GET /products/?system=DHIS2
 ```
 
+## FHIR
+
+* Products may also be returned as FHIR Concept Maps. [FHIR Concept Map](https://www.hl7.org/fhir/conceptmap.html)
+* These can be founder under <http://product-master.health.gov.mw/api/v1/fhir>
+
 ## Response Codes
 
 ### HTTP Status Codes
