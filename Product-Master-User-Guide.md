@@ -43,7 +43,7 @@ Examples:
 GET /products/?pageSize=10&page=2&name=rhze
 
 # Get a product from a particular system
-GET /products/?system=DHIS2
+GET /products/HH-AZ90-AA?system=DHIS2
 ```
 
 ## FHIR
