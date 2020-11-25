@@ -17,7 +17,7 @@ The API exposes the following resources:
 
 Which results are returned can be controlled using the `limit` and `page` parameters as follows:
 
-* `pageSize` - default=10; set the number of results returned in a request. Set limit=0 to return all results.
+* `pageSize` - default=10; set the number of results returned in a request.
 * `page` - default=1; set the page number of the results returned
 
 Examples:
