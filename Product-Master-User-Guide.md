@@ -27,7 +27,7 @@ Examples:
 GET /products/?pageSize=15
 
 # Fetch the next 15 results
-GET /products/?&pageSize=15&page=2
+GET /products/?pageSize=15&page=2
 ```
 
 ## Filters
